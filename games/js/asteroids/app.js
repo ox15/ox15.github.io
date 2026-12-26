@@ -42,6 +42,7 @@ fxExplode = new Sound("sounds/explode.m4a");
 fxHit = new Sound("sounds/hit.m4a", 5);
 fxLaser = new Sound("sounds/laser.m4a", 5, 0.5);
 fxThrust = new Sound("sounds/thrust.m4a");
+fxLevelUp = new Sound("sounds/levelup.mp3");
 var soundChecked
 
 
@@ -268,6 +269,7 @@ function newLevel() {
 	textAlpha = 1.0
 	ship = newShip();
 	createAsteroidBelt();
+	fxLevelUp.play()
 }
 
 function newShip() {
